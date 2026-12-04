@@ -91,6 +91,8 @@ export const packages = [
       "For larger businesses, multi location organisations and companies with complex marketing and sales operations.",
     intro:
       "Everything in Market Expansion, plus deeper technology integration, attribution and strategic oversight.",
+    includesLabel: null,
+    includes: [],
     extrasLabel: "Everything included in Market Expansion, plus",
     extras: [
       { service: "Custom dashboards", detail: "Reporting environments built around the company's specific KPIs" },
@@ -152,3 +154,34 @@ export const comparison = {
     { label: "Quarterly strategy reviews", values: [false, false, true] },
   ],
 };
+
+export const exclusions = [
+  {
+    title: "Media and advertising spend",
+    detail: "Budget paid to Google, Meta or other advertising platforms is billed by those platforms.",
+  },
+  {
+    title: "Website redesigns and rebuilds",
+    detail: "A full redesign or rebuild is scoped and quoted as a separate project.",
+  },
+  {
+    title: "Software subscriptions and licences",
+    detail: "CRM platforms, tools and third party licences are billed by their providers.",
+  },
+  {
+    title: "Large custom software development",
+    detail: "Substantial development work is scoped and quoted separately.",
+  },
+  {
+    title: "Unlimited content production",
+    detail: "Content is produced to the agreed monthly allocation.",
+  },
+  {
+    title: "Additional markets",
+    detail: "Markets beyond the agreed package are added by written agreement.",
+  },
+  {
+    title: "Work beyond the monthly allocation",
+    detail: "Additional implementation is quoted before any of it begins.",
+  },
+];

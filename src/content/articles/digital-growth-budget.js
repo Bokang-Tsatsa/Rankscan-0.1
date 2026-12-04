@@ -6,8 +6,8 @@ export default {
     "Most digital budgets are set by comparison or by habit. A defensible budget starts from the value of an enquiry and the cost of producing one.",
   date: "2026-12-02",
   readingTime: 8,
-  image: "artStrategy",
-  imageAlt: "Planning notes, a notebook and a laptop on a wooden table",
+  image: "aboutTeam",
+  imageAlt: "Colleagues working through a planning problem around a laptop",
   body: [
     {
       type: "p",

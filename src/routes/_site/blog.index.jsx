@@ -59,7 +59,7 @@ function Insights() {
               params={{ slug: featured.slug }}
               className="group grid gap-8 rounded-2xl border border-brand-line p-4 transition-colors hover:border-brand-ink/25 md:p-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-12"
             >
-              <div className="overflow-hidden rounded-xl">
+              <div className="aspect-[16/10] overflow-hidden rounded-xl bg-brand-surface">
                 <Image
                   src={images[featured.image]}
                   alt={featured.imageAlt}

@@ -6,8 +6,8 @@ export default {
     "Competitor research is usually a review of tactics. The useful version is a review of structure, positioning and follow through.",
   date: "2026-10-26",
   readingTime: 8,
-  image: "artStrategy",
-  imageAlt: "Printed strategy documents and notes laid out on a wooden table during a planning session",
+  image: "svcSearch",
+  imageAlt: "A professional researching competitor information at a desk in a bright minimal office",
   body: [
     {
       type: "p",

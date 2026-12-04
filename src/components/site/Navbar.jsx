@@ -51,7 +51,7 @@ export default function Navbar() {
               aria-current={isActive(item.to) ? "page" : undefined}
               className={`group relative rounded-full px-4 py-2 text-[13.5px] font-medium transition-all duration-300 ${
                 isActive(item.to)
-                  ? "bg-brand-peach text-brand-ink shadow-[0_0_0_1px_rgba(255,96,54,0.28),0_6px_20px_-8px_rgba(255,96,54,0.65)]"
+                  ? "bg-white text-brand-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_0_0_1px_rgba(0,0,0,0.06),0_10px_26px_-8px_rgba(0,0,0,0.30)]"
                   : "text-brand-ink/75 hover:text-brand-ink"
               }`}
             >

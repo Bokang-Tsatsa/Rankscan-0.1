@@ -3,6 +3,7 @@ import PageHero from "@/components/site/PageHero";
 import Reveal from "@/components/site/Reveal";
 import PackageBlock from "@/components/pricing/PackageBlock";
 import ComparisonTable from "@/components/pricing/ComparisonTable";
+import Exclusions from "@/components/pricing/Exclusions";
 import CtaBand from "@/components/site/CtaBand";
 import { packages } from "@/content/pricing";
 import { pageHead } from "@/lib/seo";
@@ -51,6 +52,8 @@ function Pricing() {
           </Reveal>
         </div>
       </section>
+
+      <Exclusions />
 
       <CtaBand
         eyebrow="Not sure which fits?"
