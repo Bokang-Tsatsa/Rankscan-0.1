@@ -1,4 +1,4 @@
-import { motion, useReducedMotion } from "framer-motion";
+import Reveal from "@/components/site/Reveal";
 import { Image } from "@/components/ui/image";
 
 export default function Photo({
@@ -11,17 +11,9 @@ export default function Photo({
   priority = false,
   fittingType = "fill",
 }) {
-  const reduce = useReducedMotion();
-
   return (
     <div className={`group relative overflow-hidden bg-brand-surface ${rounded} ${ratio} ${className}`}>
-      <motion.div
-        className="h-full w-full"
-        initial={reduce ? false : { clipPath: "inset(0 0 12% 0)", opacity: 0 }}
-        whileInView={{ clipPath: "inset(0 0 0% 0)", opacity: 1 }}
-        viewport={{ once: true, margin: "-60px" }}
-        transition={{ duration: 0.95, ease: [0.16, 1, 0.3, 1] }}
-      >
+      <Reveal y={10} className="h-full w-full">
         <Image
           src={src}
           alt={alt}
@@ -31,7 +23,7 @@ export default function Photo({
             zoom ? "group-hover:scale-[1.045]" : ""
           }`}
         />
-      </motion.div>
+      </Reveal>
     </div>
   );
 }

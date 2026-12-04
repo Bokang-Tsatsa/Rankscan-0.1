@@ -23,7 +23,7 @@ function Cell({ value }) {
 
 export default function ComparisonTable() {
   return (
-    <div className="overflow-x-auto">
+    <div className="relative w-full max-w-full overflow-x-auto overscroll-x-contain">
       <table className="w-full min-w-[720px] border-collapse text-left">
         <thead>
           <tr className="border-b border-brand-ink/15">

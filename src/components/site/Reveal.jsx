@@ -1,18 +1,39 @@
-import { motion, useReducedMotion } from "framer-motion";
+import { useEffect, useRef } from "react";
 
-export default function Reveal({ children, delay = 0, y = 26, className = "", as = "div" }) {
-  const reduce = useReducedMotion();
-  const MotionTag = motion[as] || motion.div;
+// One shared observer for every reveal on the page; the animation itself is a CSS transition
+// (compositor only), instead of a framer-motion instance per block.
+let observer;
+const getObserver = () => {
+  if (!observer) {
+    observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-in");
+            observer.unobserve(entry.target);
+          }
+        }
+      },
+      { rootMargin: "0px 0px -60px 0px" },
+    );
+  }
+  return observer;
+};
+
+export default function Reveal({ children, delay = 0, y = 26, className = "", as: Tag = "div" }) {
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return undefined;
+    const io = getObserver();
+    io.observe(el);
+    return () => io.unobserve(el);
+  }, []);
 
   return (
-    <MotionTag
-      className={className}
-      initial={reduce ? false : { opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-70px" }}
-      transition={{ duration: 0.75, delay, ease: [0.16, 1, 0.3, 1] }}
-    >
+    <Tag ref={ref} className={`reveal ${className}`} style={{ "--reveal-y": `${y}px`, "--reveal-delay": `${delay}s` }}>
       {children}
-    </MotionTag>
+    </Tag>
   );
 }

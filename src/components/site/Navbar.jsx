@@ -37,9 +37,9 @@ export default function Navbar() {
   const isActive = (to) => (to === "/" ? pathname === "/" : pathname.startsWith(to));
 
   return (
-    <header className="sticky top-0 z-50 border-b border-brand-line bg-white/95 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-brand-line bg-white">
       <div className="shell flex h-[72px] items-center justify-between gap-4 md:h-[96px]">
-        <Link to="/" aria-label="RankScan home" className="transition-opacity duration-300 hover:opacity-80">
+        <Link to="/" aria-label="RankScan home" className="tap transition-opacity duration-300 hover:opacity-80">
           <Logo />
         </Link>
 
@@ -89,7 +89,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed inset-x-0 bottom-0 top-[72px] z-40 overflow-y-auto border-t border-brand-line bg-white lg:hidden"
+            className="fixed inset-x-0 bottom-0 top-[72px] z-40 overflow-y-auto overscroll-contain border-t border-brand-line bg-white lg:hidden"
           >
             <div className="shell flex min-h-full flex-col justify-between py-8">
               <nav aria-label="Mobile" className="flex flex-col">

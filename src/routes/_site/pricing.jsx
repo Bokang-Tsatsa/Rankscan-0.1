@@ -46,7 +46,7 @@ function Pricing() {
                 begins.
               </p>
             </div>
-            <div className="mt-10 rounded-2xl border border-brand-line bg-white p-5 md:p-7">
+            <div className="mt-10 min-w-0 max-w-full rounded-2xl border border-brand-line bg-white p-5 md:p-7">
               <ComparisonTable />
             </div>
           </Reveal>

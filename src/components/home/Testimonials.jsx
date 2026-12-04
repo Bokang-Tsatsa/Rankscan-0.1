@@ -103,7 +103,7 @@ export default function Testimonials() {
                 type="button"
                 onClick={() => setIndex(item)}
                 aria-label={`Show review ${item + 1}`}
-                className={`h-1 flex-1 rounded-full transition-colors ${item === index ? "bg-brand-orange" : "bg-brand-line"}`}
+                className={`tap-bar h-1 flex-1 rounded-full transition-colors ${item === index ? "bg-brand-orange" : "bg-brand-line"}`}
               />
             ))}
           </div>

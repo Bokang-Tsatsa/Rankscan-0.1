@@ -19,7 +19,7 @@ export default function FeaturedInsights() {
           <Reveal delay={0.1}>
             <Link
               to="/blog"
-              className="inline-flex items-center gap-1.5 border-b border-brand-ink/20 pb-0.5 text-[13.5px] font-medium text-brand-ink transition-colors hover:border-brand-orange hover:text-brand-orange"
+              className="tap inline-flex items-center gap-1.5 border-b border-brand-ink/20 pb-0.5 text-[13.5px] font-medium text-brand-ink transition-colors hover:border-brand-orange hover:text-brand-orange"
             >
               All insights
             </Link>

@@ -88,7 +88,7 @@ export default function HowItWorks() {
                   type="button"
                   onClick={() => setActive(index)}
                   aria-label={`Show stage ${item.n} ${item.title}`}
-                  className={`h-1 rounded-full transition-colors ${active === index ? "bg-brand-orange" : "bg-white/15 hover:bg-white/30"}`}
+                  className={`tap-bar h-1 rounded-full transition-colors ${active === index ? "bg-brand-orange" : "bg-white/15 hover:bg-white/30"}`}
                 />
               ))}
             </div>

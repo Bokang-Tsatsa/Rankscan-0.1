@@ -57,7 +57,7 @@ function Results() {
                       ratio={index === 0 ? "aspect-[16/9]" : "aspect-[4/3]"}
                       rounded="rounded-none"
                     />
-                    <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1.5 text-[10.5px] font-bold uppercase tracking-[0.14em] text-brand-ink backdrop-blur">
+                    <span className="absolute left-4 top-4 rounded-full bg-white px-3 py-1.5 text-[10.5px] font-bold uppercase tracking-[0.14em] text-brand-ink">
                       {study.status}
                     </span>
                   </div>

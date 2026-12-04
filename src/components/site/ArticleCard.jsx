@@ -23,7 +23,7 @@ export default function ArticleCard({ article, featured = false }) {
         <Link
           to="/blog/category/$category"
           params={{ category: article.category }}
-          className="font-bold text-brand-orangeText transition-opacity hover:opacity-70"
+          className="tap font-bold text-brand-orangeText transition-opacity hover:opacity-70"
         >
           {categoryName(article.category)}
         </Link>
@@ -41,7 +41,7 @@ export default function ArticleCard({ article, featured = false }) {
       <Link
         to="/blog/$slug"
         params={{ slug: article.slug }}
-        className="mt-5 inline-flex w-fit items-center gap-1.5 border-b border-brand-ink/20 pb-0.5 text-[13px] font-medium text-brand-ink transition-colors hover:border-brand-orange hover:text-brand-orange"
+        className="tap mt-5 inline-flex w-fit items-center gap-1.5 border-b border-brand-ink/20 pb-0.5 text-[13px] font-medium text-brand-ink transition-colors hover:border-brand-orange hover:text-brand-orange"
       >
         Read the article
       </Link>

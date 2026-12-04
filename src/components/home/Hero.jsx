@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { Link } from "@tanstack/react-router";
-import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import CtaButton from "@/components/site/CtaButton";
 import DotGrid from "@/components/site/DotGrid";
 import Photo from "@/components/site/Photo";
@@ -10,8 +10,6 @@ import { images } from "@/content/images";
 export default function Hero() {
   const photoRef = useRef(null);
   const reduce = useReducedMotion();
-  const { scrollYProgress } = useScroll({ target: photoRef, offset: ["start start", "end start"] });
-  const parallax = useTransform(scrollYProgress, [0, 1], [0, 46]);
 
   return (
     <section className="relative overflow-hidden bg-white">
@@ -52,7 +50,7 @@ export default function Hero() {
                 <span aria-hidden="true" className="h-1 w-1 rounded-full bg-brand-orange" />
                 06 core capabilities
               </span>
-              <Link to="/about" className="font-medium text-brand-ink underline decoration-brand-line underline-offset-4 transition-colors hover:decoration-brand-orange">
+              <Link to="/about" className="tap font-medium text-brand-ink underline decoration-brand-line underline-offset-4 transition-colors hover:decoration-brand-orange">
                 How we work
               </Link>
             </div>
@@ -61,7 +59,7 @@ export default function Hero() {
 
         <div className="relative">
           <div aria-hidden="true" className="absolute -left-4 top-10 hidden h-24 w-24 rounded-2xl bg-brand-peachDeep lg:block" />
-          <motion.div ref={photoRef} style={reduce ? undefined : { y: parallax }}>
+          <motion.div ref={photoRef}>
             <Photo
               src={images.heroHome}
               alt="Two business professionals reviewing a printed roadmap at a table in a bright office"
